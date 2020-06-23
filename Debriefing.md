@@ -1,5 +1,5 @@
 # Rijksmuseum TicketFlow - Q42
-## Debriefing
+
 Debriefing Q42 - Rijksmuseum Ticket Flow
 
 ### Probleem:
