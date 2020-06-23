@@ -35,3 +35,4 @@ _*BankGiroLoterij - gratis toegang_
 **Overige punten:**
 - Beschikbaarheid van rondleidingen (groepsgrootte heeft hier invloed op)
 - Lijstje met prijsopgave (producten in het winkelmandje + totaalprijs)
+
