@@ -30,6 +30,7 @@ Mensen.
 ### Kritieke punten accessibility:
 - Eerste lijst met ticket opties (kortingen *BGL, kinderen gratis etc.)
 - Datepicker
+
 _*BankGiroLoterij - gratis toegang_
 
 **Overige punten:**
