@@ -11,3 +11,78 @@ In de huidige flow hebben we wat problemen gevonden:
 - Focus states zijn niet duidelijk
 - Bij de meest ingewikkelde stap in de huidige flow, datum selectie, wordt de gebruiker "verstoord" met extra opties: doneren en multimedia.
 
+### Toegankelijkheid
+Heel veel getest met ARIA en verschillende aria-labels:
+> hier kan je alles vinden over aria: https://www.w3.org/TR/html-aria/#:~:text=ARIA%20in%20HTML%20is%20a,subject%20to%20change%20without%20notice.
+
+Dingen die we kunnen toevoegen: 
+### aria-current="page"
+##### Voor de huidige pagina
+zo kan je weten wat de huidige pagina is waar je nu op bent. Er word voorgelezen welke pagina diegene nu op staat.
+Handig voor onze pagina's/stappen. 
+
+Met aria-current heb je og meer keuzes zoals locatie, tijd, dag zodat het bijvoorbeeld in een kalender daar gelijk de focus is: http://design-patterns.tink.uk/aria-current/#:~:text=The%20aria%2Dcurrent%20attribute%20indicates,be%20set%20to%20%22true%22.
+
+### aria-controls 
+##### Voor totaal en aantal prijzen & misschien date picker
+Zo kan iemand horen of iets in verbinding staat met iets anders, zoals wat wij hebben met de prijzen en totaal prijzen. Dit werkt met id's en het kan zijn dat hierdoor de focus verplaatst. Ook is dit misschien handig in onze date picker omdat elke keuze weer invloed heeft op het volgende en ze elkaar hierin triggeren. 
+
+https://tink.uk/using-the-aria-controls-attribute/
+
+### aria-describedby 
+##### handig voor algemeen
+Dit beschrijft een element of meerdere elementen. Ook dit werkt met ID's. MDN had een goed voorbeeld. Hier zie je dat de buitenste div word beschreven door de p met gelinkte ID's
+```html
+<div role="application" aria-labelledby="calendar" aria-describedby="info">
+    <h1 id="calendar">Calendar</h1>
+    <p id="info">
+        This calendar shows the game schedule for the Boston Red Sox.
+    </p>
+    <div role="grid">
+        ...
+    </div>
+</div>
+```
+https://www.w3.org/TR/wai-aria-1.1/#aria-describedby
+https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-describedby_attribute
+
+### aria-disabled 
+##### navigatie & "ga verder" knop
+Hiermee kan de screenreader aan geven dat er een knop of link is, alleen dat deze (nog) niet beschikbaar is. Dit kunnen wij goed gebruiken in de navigatie maar ook in de "ga verder" knoppen als nog niet alles is in gevuld. In dit (https://a11y-101.com/development/aria-disabled) artikel staat hoe we ervoor kunnen zorgen dat als iets in een form veranderd dat de aria veranderd en dat de gebruiker hie rop de hoogde word gesteld. Zij gebruiken hiervoor aria-live="assertive" maar je kan beter aria-live="polite" gebruiken. Deze leest pas de knop voor zodra iemand klaar is met typen of klikken. Het eerste word gelijk geactiveerd wat misschien rommelig kan klinken. 
+
+https://www.w3.org/TR/wai-aria-1.1/#aria-disabled
+### aria-live
+This attribute will tell the screen reader how important this change really is.
+
+#### polite
+By giving it the polite value you tell the screen reader: This is important but you can inform the user while he is not busy navigating or consuming other information. So when the user is idle the change event will still trigger the update of the shopping list. Keep the user in control and do not overthrow them with information from continuously updates.
+
+#### off
+This is the default setting which is great because you don't have to worry everything starts screaming to the user.
+
+#### assertive
+You should never use this on a shopping cart especially when a user can select a number of items. The screen reader will then annoy the user with endless bloat on information changes. This is a real bad experience imagine someone speaking in your ear every time you add one item of the same product in your order.
+
+### aria-invalid
+##### Voor formulieren die niet goed zijn ingevuld 
+Dit geeft aan wanneer een input niet goed is ingevuld. Deze melding heeft verschillende feedbacks punten zoals false, true, grammer en spelling. Alles wat daarbuiten valt moet onder true vallen. MDN geeft een aantal voorbeelden hoe je dit kan gaan toepassen: [MDN](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-invalid_attribute)
+
+#### aria-label
+##### Voor de plus/min knoppen, (totaal)prijzen, donaties
+Dit zorgt ervoor dat je meer content kan geven zonder dat het zichtbaar word op de pagina. Als de teksten wel zichtbaar moeten worden, moeten we labelledby gebruiken. Dit is voor ons heel handig voor de prijzen en plus/min knoppen. 
+
+### aria-labelledby
+##### Om de relatie tussen labels en inputs aan te geven
+Dit verschilt niet veel van de descripedby. Het legt de relatie tussen verschillende elementen die met elkaar te maken hebben. Dit kan ook handig zijn voor formulieren, inputs en labels zodat gebruikers altijd weten welke bij elkaar horen. Hier staan een aantal voorbeelden van hoe je het kan gebruiken: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-labelledby_attribute Voor ons is het misschien handig om deze te gebruiken om de relatie tussen inputs en labels te leggen. 
+
+### Error messages
+##### voor required inputs in onze formulieren
+In dit artikel word er uitgelegd hoe we met error messages en screenreader om kunnen gaan. Er worden 2 manier uitgelicht die voor ons wellicht handig zijn
+https://hiddedevries.nl/en/blog/2017-04-04-how-to-make-inline-error-messages-accessible
+
+### aria-hidden
+##### Gebruikt om sommige onderdelen onzichtbaar te maken voor de screenreader
+We kunnen deze misschien gebruiken om onze buttons onzichtbaar te maken voor de screenreader.
+> UPDATE: We hebben aria-hidden niet gebruikt, in plaats daarvan hebben we de buttons omgeschreven naar div.
+> aria-hidden op buttons geeft verschillende uitkomsten cross-browser
+ 
