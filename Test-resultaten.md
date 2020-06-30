@@ -77,3 +77,33 @@ Vinkjes weghalen als je op de pagina zit
 ### stap 5 
 formulier invullen krijgt hij geen feedback bij foute waardes
 Datum wordt niet voorgelezen. 
+
+# SUPER USER
+# Notities Test 3 Jesse (16-06-20)
+
+## Aanvang van de test:
+Screenreader: NVDA
+
+## Tijdens de test:
+
+### Stap 1
+probleemloos
+
+### Stap 2
+"i" zegt niet zoveel, snapt wel dat het voor extra informatie is
+
+### Stap 3
+"Mooi dat de tijden open vouwen nadat het dagdeel is geselecteerd"
+
+Volgorde van de datum nog verbeteren
+
+### Stap 4
+Dit kost allemaal geld dus die sla ik over
+
+### Stap 5
+Logisch en duidelijk.
+
+### Stap 6
+Datum nog parsen naar Nederlandse indeling
+
+### Callendy
