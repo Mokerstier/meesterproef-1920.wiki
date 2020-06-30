@@ -1,6 +1,47 @@
+### buildscripts voor de server gemaakt:
+```
+//Javascript ->
+const gulp = require('gulp')
+const concat = require('gulp-concat')
+
+return gulp.src([
+        './src/js/*.js',
+    ])
+    .pipe(concat('index.js'))
+    .pipe(gulp.dest('./static/js'))
+```
+
+```
+//CSS ->
+const gulp = require('gulp')
+const concat = require('gulp-concat')
+const autoprefixer = require('gulp-autoprefixer')
+const cleanCSS = require('gulp-clean-css')
+
+return gulp.src([
+    './src/css/*.css',
+  ])
+    .pipe(concat('index.css'))
+    .pipe(cleanCSS())
+    .pipe(autoprefixer({
+      cascade: false
+    }))
+    .pipe(gulp.dest('./static/css'))
+```
+
 ### .csv -> .json
 In de eerste week van het project hebben we ervoor gekozen om de `.csv` bestanden om te schrijven naar `.json`. De tool die we hiervoor hebben gebruikt is [Convert CSV to JSON](https://www.convertcsv.com/csv-to-json.htm). We hebben de bestanden uiteindelijk zelf op de server opgeslagen als `.json`.
 De reden dat we voor deze aanpak hebben gekozen was omdat we hebben geprobeerd om de `.csv` bestanden op de server te parsen, maar dit resulteerde in een rare uitkomst. Er is is geprobeerd om het met een npm-package te doen: [csv-parser](https://www.npmjs.com/package/csv-parser) helaas dus zonder succes. 
+
+Later nog dingen aan de dataset toegevoegd die handig uitkwamen voor ons om bepaalde formulier waarden te gebruiken en beschrijvingen toe te voegen.
+```
+        "paragraphContentTitle":"Starttijd reserveren",
+        "paragraphContent": "Voor het Rijksmuseum is het noodzakelijk om een starttijd te reserveren. Eenmaal binnen mag je zo lang blijven 
+                             als je wilt.",
+        "paragraphContentListItems": ["Vriend van het Rijksmuseum? Dan hoef je geen starttijd te boeken en mag je onbeperkt naar het 
+                                     museum.", "Heb je een Museumkaart, BankGiro Loterij VIP-KAART, Lidmaatschapskaart KOG, VVAK, 
+                                     Vereniging Rembrandt, I Amsterdam City Card of ICOM card? Dan hoef je geen starttijd te boeken"]
+```
 
 ### Alle data beschikbaar
 Nu we alle data beschikbaar hebben als `.json` kunnen we deze gebruiken in onze template engine (ejs) en in onze server logica. We vonden het belangrijk om met de data van het Rijksmuseum te werken omdat dit een realistisch beeld zou scheppen van ons prototype (zo zou het in het echt kunnen zijn).
