@@ -42,7 +42,18 @@ Hoe kunnen we de datepicker optimaliseren als de client JS niet beschikbaar is (
 Ik legde hem uit dat ik we hadden nagedacht over de date-picker en dat alles met javascript gebeurt. We hebben het over de ideen gehad en besloten om dan maar iets meer opties te presenteren.
 
 ## Week 3
+#### 3.1 Code review - Laurens
+Hoe kunnen we buttons "onzichtbaar" maken voor screenreaders
+Laurens zei dat hij het heel interessant vond dat we dingen wouden verbergen om de visueel beperkte gebruiker te ontlasten, maar hij had er zelf helemaal geen ervaring mee. Hijzelf kwam niet verder dan aria-hidden maar dat was niet wat we wilden. Ik legde hem uit dat ik misschien wel gewoon een div wou gaan inzetten en een beetje anti semantiek te doen. Die visueel beperkte had die button toch niet nodig?
 
+#### 3.2 Design review -  Koop
+Hoe kunnen we door micro interacties de user delight verbeteren?
+Het gesprekje dat we hadden resulteerde in het creeren van deze [schets](https://user-images.githubusercontent.com/33430655/86132312-0017e880-bae7-11ea-9fc8-ce5a74ef4150.jpeg). Het idee was duidelijk het zou een meer horizontale lay-out moeten worden met wat subtiele animaties als overgang.
+
+#### 3.3 Testen Hannes 
+[Resultaten van de test met Hannes](https://github.com/Mokerstier/meesterproef-1920/wiki/Test-resultaten#notities-test-1-hannes-walraven-10-06-20)
+#### 3.4 Testen Roger
+[Resultaten van testen met Roger](https://github.com/Mokerstier/meesterproef-1920/wiki/Test-resultaten#notities-test-1-roger-ravelli-11-06-20)
 ## Week 4
 
 ## Week 5
