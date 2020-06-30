@@ -141,8 +141,21 @@ Voorbeeld: inclusief fallback voor als javascript uit staat.
 [Video van flow zonder javascript](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
 Meer informatie over de aanpak voor zonder javascript vind je [hier](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Design-rationale#tickets-bestellen-zonder-javascript)
 
-## Datepicker tonen van beschikbaarheid:
+# Datepicker tonen van beschikbaarheid:
+## Unieke beschikbare dagen terug geven aan de gebruiker
+```
+    function getUnique(data) {
+      const uniqueArray = [];
 
+      for (let value of data) {
+        if (uniqueArray.indexOf(value) === -1) {
+          uniqueArray.push(value);
+        }
+      }
+      return uniqueArray;
+    }
+```
+Deze functie word meerdere malen in de date-picker ingezet en is extreem handig. Deze heeft ons erg geholpen met het minimaliseren van de overflow aan informatie aan de gebruiker.
 Functie geschreven om de lijst met opties weer op te schonen als de gebruiker terug gaat
 ```
     function removeChilds(className) {
@@ -155,6 +168,7 @@ Functie geschreven om de lijst met opties weer op te schonen als de gebruiker te
 ```
 ## Dynamische aria-labels
 Dynamische aria-labels gemaakt om UX te verbeteren:
+- Variant 1:
 ```
             const legend = document.querySelector(".legend-date");
             if (daysArray.length == 1) {
@@ -169,7 +183,21 @@ Dynamische aria-labels gemaakt om UX te verbeteren:
               );
             } 
 ```
-
+- Variant 2:
+```
+                if (startMorning.length == 0 || startMidday.length == 0) {
+                  const legend = document.querySelector(".legend-day-period");
+                  legend.setAttribute(
+                    "aria-label",
+                    `Wanneer op de dag wil je komen? Kies uit 1 beschikbare optie`
+                  );
+                } else {
+                  legend.setAttribute(
+                    "aria-label",
+                    `Wanneer op de dag wil je komen? Kies uit 2 beschikbare opties.`
+                  );
+                }
+```
 ## Error handler
 De gebruiker informeren over zijn status
 ```
