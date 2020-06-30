@@ -38,8 +38,11 @@ Spaghetti code bij de ticketsamenstelling (data filteren) op de client?
 Joost adviseerde me om te gaan kijken naar functional programming. En Mohamad hierbij te betrekken.
 
 #### 2.2 Design review - Koop
-Hoe kunnen we de datepicker optimaliseren als de client JS niet beschikbaar is (er zijn al wat ideen maar nog geen concrete oplossing)?
+Hoe kunnen we de date-picker optimaliseren als de client JS niet beschikbaar is (er zijn al wat ideen maar nog geen concrete oplossing)?
 Ik legde hem uit dat ik we hadden nagedacht over de date-picker en dat alles met javascript gebeurt. We hebben het over de ideen gehad en besloten om dan maar iets meer opties te presenteren.
+
+#### 2.3 Demo voor Q42
+Voor de tweede demo van Q42 hadden we alweer behoorlijk wat om te laten zien. Er waren geen tables meer ingezet in de order straat we hadden een duidelijk beeld van hoe de flow eruit kwam te zien. En waren ook een behoorlijk eind met de datum-picker. We kregen goede feedback op onze buttons, lay-out en een kritische noot bij het presenteren van de beschikbare tijden.
 
 ## Week 3
 #### 3.1 Code review - Laurens
@@ -54,6 +57,9 @@ Het gesprekje dat we hadden resulteerde in het creeren van deze [schets](https:/
 [Resultaten van de test met Hannes](https://github.com/Mokerstier/meesterproef-1920/wiki/Test-resultaten#notities-test-1-hannes-walraven-10-06-20)
 #### 3.4 Testen Roger
 [Resultaten van testen met Roger](https://github.com/Mokerstier/meesterproef-1920/wiki/Test-resultaten#notities-test-1-roger-ravelli-11-06-20)
+
+##### 3.5 Demo voor Q42
+We hadden onze test resultaten van onze eerste twee test alweer verwerkt in ons design en konden met trots ons nieuwe prototype laten zien. Q42 reageerde enthousiast op onze bevindingen.
 ## Week 4
 
 ## Week 5
