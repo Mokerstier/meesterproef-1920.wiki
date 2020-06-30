@@ -141,3 +141,48 @@ Voorbeeld: inclusief fallback voor als javascript uit staat.
 [Video van flow zonder javascript](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
 Meer informatie over de aanpak voor zonder javascript vind je [hier](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Design-rationale#tickets-bestellen-zonder-javascript)
 
+## Datepicker tonen van beschikbaarheid:
+
+Functie geschreven om de lijst met opties weer op te schonen als de gebruiker terug gaat
+```
+    function removeChilds(className) {
+      submit.disabled = true;
+      const container = document.querySelector(className);
+      Array.from(container.children).map((child) => {
+        child.remove();
+      });
+    }
+```
+## Dynamische aria-labels
+Dynamische aria-labels gemaakt om UX te verbeteren:
+```
+            const legend = document.querySelector(".legend-date");
+            if (daysArray.length == 1) {
+              legend.setAttribute(
+                "aria-label",
+                `Op welke datum wil je komen? Kies uit ${daysArray.length} beschikbare optie`
+              );
+            } else {
+              legend.setAttribute(
+                "aria-label",
+                `Op welke datum wil je komen? Kies uit ${daysArray.length} beschikbare opties met de pijltjes toetsen. `
+              );
+            } 
+```
+
+## Error handler
+De gebruiker informeren over zijn status
+```
+    function expoError() {
+      validationError.classList.remove("hidden");
+      validationError.textContent =
+        "Er is geen rondleiding beschikbaar voor uw groepsgrootte";
+      validationError.scrollIntoView();
+    }
+```
+
+## Feedback geven
+Dynamisch de prijs updaten om de gebruiker te informeren over zijn bestelling
+```
+ totalPriceContainer.value = `Totale prijs: €${parseFloat(totalPrice / 100).toFixed(2)}`
+```
