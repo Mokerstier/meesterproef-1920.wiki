@@ -90,9 +90,13 @@ We kunnen deze misschien gebruiken om onze buttons onzichtbaar te maken voor de 
 Zodra je een ticket wilt bestellen kom je al snel de plus en min buttons tegen waarmee je tickets kan selecteren. Ook heb je de mogelijkheid om dit te doen in de dropdown, die tussen de twee buttons staat.
 
 Deze buttons leverde bij het testen met mensen die blind zijn al snel verwarring op. Ook heel begrijpelijk als je er niks aan hebt. Om een button weg te stoppen voor de screen reader moet je nog best veel moeite voor doen. Daarnaast is dat eigenlijk ook helemaal niet gewenst. Onze oplossing hiervoor was om div’s te gebruiken in plaats van buttons. Deze div’s zijn met de screen reader niet te bereiken maar lijken en doen nog wel alsof ze buttons zijn. Bij de tweede test bleek dit een succes. De gebruiker had een veel beter (en “schoner”) overzicht van de pagina en kon veel makkelijker zonder afleiding tickets selecteren. Omdat er gebruik werd gemaakt van een dropdown werden deze twee buttons niet gemist.
+
 Voorbeeld: inclusief fallback voor als javascript uit staat.
 ```
 <% if (javascript == 1) {%>
           <div aria-hidden="true" class="add-ticket">+</div>
 <% } %>
 ```
+[Video van flow zonder javascript](https://drive.google.com/file/d/1dV3IDxs-gg50V2rfQWg4o9a91VITOYM-/view?usp=sharing)
+Meer informatie over de aanpak voor zonder javascript vind je [hier](https://github.com/Mokerstier/Rijksmuseum-Ticketflow/wiki/Design-rationale#tickets-bestellen-zonder-javascript)
+
