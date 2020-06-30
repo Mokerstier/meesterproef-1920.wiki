@@ -30,6 +30,7 @@ Ik legde uit dat we bezig waren om het oorspronkelijke idee na te maken en dan p
 
 ## Week 2
 Nog meer bouwen want we willen zo snel mogelijk testen.
+Begonnen aan de local storage de eerste 2 stappen worden nu al opgeslagen.
 
 Eerste demo voor Q42 ging goed ze waren onder de indruk hoever we al waren ook wat betreft de data.
 
@@ -45,13 +46,15 @@ Ik legde hem uit dat ik we hadden nagedacht over de date-picker en dat alles met
 Voor de tweede demo van Q42 hadden we alweer behoorlijk wat om te laten zien. Er waren geen tables meer ingezet in de order straat we hadden een duidelijk beeld van hoe de flow eruit kwam te zien. En waren ook een behoorlijk eind met de datum-picker. We kregen goede feedback op onze buttons, lay-out en een kritische noot bij het presenteren van de beschikbare tijden.
 
 ## Week 3
+- Local-storage functionaliteit afgeschreven.
+- Prioriteiten aan issue's geven
 #### 3.1 Code review - Laurens
-Hoe kunnen we buttons "onzichtbaar" maken voor screenreaders
+Hoe kunnen we buttons "onzichtbaar" maken voor screen-readers?
 Laurens zei dat hij het heel interessant vond dat we dingen wouden verbergen om de visueel beperkte gebruiker te ontlasten, maar hij had er zelf helemaal geen ervaring mee. Hijzelf kwam niet verder dan aria-hidden maar dat was niet wat we wilden. Ik legde hem uit dat ik misschien wel gewoon een div wou gaan inzetten en een beetje anti semantiek te doen. Die visueel beperkte had die button toch niet nodig?
 
 #### 3.2 Design review -  Koop
 Hoe kunnen we door micro interacties de user delight verbeteren?
-Het gesprekje dat we hadden resulteerde in het creeren van deze [schets](https://user-images.githubusercontent.com/33430655/86132312-0017e880-bae7-11ea-9fc8-ce5a74ef4150.jpeg). Het idee was duidelijk het zou een meer horizontale lay-out moeten worden met wat subtiele animaties als overgang.
+Het gesprekje dat we hadden resulteerde in het creëren van deze [schets](https://user-images.githubusercontent.com/33430655/86132312-0017e880-bae7-11ea-9fc8-ce5a74ef4150.jpeg). Het idee was duidelijk, het zou een meer horizontale lay-out moeten worden met wat subtiele animaties als overgang.
 
 #### 3.3 Testen Hannes 
 [Resultaten van de test met Hannes](https://github.com/Mokerstier/meesterproef-1920/wiki/Test-resultaten#notities-test-1-hannes-walraven-10-06-20)
@@ -61,5 +64,11 @@ Het gesprekje dat we hadden resulteerde in het creeren van deze [schets](https:/
 ##### 3.5 Demo voor Q42
 We hadden onze test resultaten van onze eerste twee test alweer verwerkt in ons design en konden met trots ons nieuwe prototype laten zien. Q42 reageerde enthousiast op onze bevindingen.
 ## Week 4
-
+- Vooral gewerkt aan het optimaliseren van aria-labels en wanneer wat voorgelezen moet worden met aria-live etc.
+- De flow zoveel mogelijk klaar maken voor de laatste test met Jesse.
+- Issues op lossen.
+- :bug: Kleine bugfixjes
+- Prioriteiten aan issue's geven
 ## Week 5
+- Laatste issue's oplossen 
+- Samen werken aan de presentaties
